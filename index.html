@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сайт-визитка Полины Новиковой, студентки группы 4616 направления «Прикладная информатика», направленность «Прикладной искусственный интеллект и наука о данных». Интересы, навыки, достижения и планы.">
+  <title>Полина Новикова — прикладной искусственный интеллект</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Основная навигация">
+      <a href="#main" class="brand" aria-label="На главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" role="img" aria-hidden="true">
+            <path d="M12 2a2.5 2.5 0 0 1 2.5 2.5c0 .3-.05.6-.14.9l3 1.7a2.5 2.5 0 1 1-2.5 4.3L12 10l-2.86 1.4a2.5 2.5 0 1 1-2.5-4.3l3-1.7c-.09-.3-.14-.6-.14-.9A2.5 2.5 0 0 1 12 2Zm0 8.6-2.3 1.1a2.5 2.5 0 0 1 1.2 2.1v5.2a2 2 0 1 0 2.2 0v-5.2a2.5 2.5 0 0 1 1.2-2.1L12 10.6Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>Полина Новикова</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="menu">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="visually-hidden">Открыть меню</span>
+      </button>
+
+      <ul class="menu" id="menu" role="list">
+        <li><a class="menu-link" href="#main">Главная</a></li>
+        <li><a class="menu-link" href="#about">Обо мне</a></li>
+        <li><a class="menu-link" href="#program">Программа</a></li>
+        <li><a class="menu-link" href="#plans">Планы</a></li>
+        <li><a class="menu-link" href="#skills">Навыки</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Прикладная информатика · Прикладной ИИ и наука о данных</p>
+          <h1>Полина Новикова — <span class="accent">студентка ГУАП</span>, группа 4616</h1>
+          <p class="hero-lead">
+            Изучаю искусственный интеллект и науку о данных, чтобы создавать
+            более грамотные модели и агентов. Учусь программировать на Python,
+            работала с нейросетями, 3D-печатью и Unreal Engine 5.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#about">Обо мне</a>
+            <a class="btn btn-ghost" href="#contacts">Связаться</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="img/hero-ai.jpg" alt="Иллюстрация нейросети и анализа данных"
+               width="640" height="640" loading="eager">
+          <figcaption class="visually-hidden">Нейросеть и анализ данных</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <p class="section-kicker">Обо мне</p>
+        <h2 id="about-title">Кто я</h2>
+        <div class="about-layout">
+          <div class="about-text">
+            <p>
+              Меня зовут <strong>Новикова Полина Игоревна</strong>. Я учусь в группе
+              <strong>4616</strong> по направлению подготовки <strong>09.03.03 «Прикладная
+              информатика»</strong>, направленность <strong>«Прикладной искусственный интеллект
+              и наука о данных»</strong>.
+            </p>
+            <p>
+              Меня очень увлекает искусственный интеллект — хочу не просто пользоваться
+              готовыми моделями, но и понимать, как они работают. В будущем хочу заниматься
+              обучением моделей и агентов, чтобы их работа становилась точнее и полезнее.
+              Мои интересы поддерживает дядя — старший разработчик (сеньор), который
+              помогает с профессиональным развитием.
+            </p>
+            <p>
+              Уже владею Python, могу собрать простой сайт в блокноте, работала с нодами
+              в Unreal Engine 5 и проходила курс по 3D-печати в Политехе.
+            </p>
+          </div>
+          <ul class="skill-list" role="list">
+            <li>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2a2.5 2.5 0 0 1 2.5 2.5c0 .3-.05.6-.14.9l3 1.7a2.5 2.5 0 1 1-2.5 4.3L12 10l-2.86 1.4a2.5 2.5 0 1 1-2.5-4.3l3-1.7c-.09-.3-.14-.6-.14-.9A2.5 2.5 0 0 1 12 2Z" fill="currentColor"/></svg>
+              </span>
+              Студентка группы 4616
+            </li>
+            <li>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 5h16v14H4V5Zm2 2v4h12V7H6Zm0 6v2h8v-2H6Zm10 0v2h2v-2h-2Z" fill="currentColor"/></svg>
+              </span>
+              Направление 09.03.03 «Прикладная информатика»
+            </li>
+            <li>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 8h2v6H3V8Zm4 0h2v6H7V8Zm4 0h2v10h-2V8Zm4 0h2v10h-2V8Z" fill="currentColor"/></svg>
+              </span>
+              Направленность «Прикладной ИИ и наука о данных»
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="program" aria-labelledby="program-title">
+      <div class="container">
+        <p class="section-kicker">Образовательная программа</p>
+        <h2 id="program-title">Как я понимаю программу «Прикладной ИИ и наука о данных»</h2>
+        <div class="prose">
+          <p>
+            По моему мнению, эта программа соединяет фундаментальные знания информатики
+            с прикладным использованием искусственного интеллекта. Её цель — научить не просто
+            разрабатывать ПО, а применять методы машинного обучения и анализа данных к реальным
+            задачам: предсказывать, классифицировать, находить закономерности и принимать решения
+            на основе данных.
+          </p>
+          <p>
+            Мне кажется наиболее интересным, что программа охватывает сразу несколько перспективных
+            направлений: обучение моделей, работа с большими данными, создание агентов и их «обучение»
+            для более грамотной работы. Это как раз то, чем мне хотелось бы заниматься профессионально.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plans" aria-labelledby="plans-title">
+      <div class="container">
+        <p class="section-kicker">Почему я здесь и куда иду</p>
+        <h2 id="plans-title">Выбор программы и мои планы</h2>
+        <div class="plans-grid">
+          <div class="plan-card">
+            <h3>Почему выбрала эту программу</h3>
+            <p>
+              Выбирала программу по интересу к искусственному интеллекту и анализу данных.
+              Хочу не просто использовать готовые нейросети, а понимать их устройство и
+              совершенствовать их работу.
+            </p>
+          </div>
+          <div class="plan-card">
+            <h3>Профессиональные планы</h3>
+            <p>
+              После университета хочу работать с обучением моделей и агентов, решая реальные
+              задачи бизнеса и науки. В ближайшие годы — набрать опыт, попробовать подработку,
+              а в перспективе — стать специалистом по обучению и доводке ИИ-моделей.
+            </p>
+          </div>
+          <div class="plan-card">
+            <h3>Что меня поддерживает</h3>
+            <p>
+              Мой дядя — senior-разработчик, он помогает разбираться в технологиях и двигаться
+              в сторону профессионального роста в области ИИ.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="section-kicker">Интересы и навыки</p>
+        <h2 id="skills-title">Мои навыки, опыт и достижения</h2>
+        <div class="prose">
+          <p>
+            В сфере ИТ у меня пока небольшой, но разносторонний опыт. Я владею языком Python,
+            могу самостоятельно собрать простой сайт, работала с нодами в Unreal Engine 5 и
+            проходила курс по 3D-печати в Политехе. Интересы меня ведут от робототехники до
+            криптографии — в 9 классе выступала с исследовательской работой по криптографии
+            на нескольких конкурсах.
+          </p>
+        </div>
+        <div class="skills-block">
+          <h3>Технологии и направления</h3>
+          <ul class="chip-list" role="list">
+            <li>Python</li>
+            <li>Машинное обучение</li>
+            <li>Анализ данных</li>
+            <li>Unreal Engine 5 (ноды)</li>
+            <li>3D-печать</li>
+            <li>Робототехника</li>
+            <li>Криптография</li>
+            <li>Основы HTML/CSS</li>
+          </ul>
+        </div>
+        <div class="skills-block">
+          <h3>Достижения и мероприятия</h3>
+          <ul class="achieve-list" role="list">
+            <li>
+              <strong>Исследовательская работа по криптографии</strong> — выступление на нескольких
+              конкурсах (9 класс).
+            </li>
+            <li>
+              <strong>Курс по 3D-печати</strong> — Политех, практическая работа с 3D-принтером.
+            </li>
+            <li>
+              <strong>Занятия робототехникой</strong> — базовый опыт конструирования и программирования.
+            </li>
+            <li>
+              <strong>Unreal Engine 5</strong> — работа с нодами (визуальное программирование).
+            </li>
+          </ul>
+        </div>
+        <div class="gallery grid-works" role="list">
+          <figure class="work-card" role="listitem">
+            <img src="img/work-data.jpg" alt="Графики анализа данных и машинного обучения" width="640" height="420" loading="lazy">
+            <figcaption><h3>Анализ данных</h3><p>Визуализация данных и ML-моделей.</p></figcaption>
+          </figure>
+          <figure class="work-card" role="listitem">
+            <img src="img/work-robot.jpg" alt="Иллюстрация робототехники и машинного обучения" width="640" height="420" loading="lazy">
+            <figcaption><h3>Робототехника</h3><p>Интересы в области конструирования и ИИ.</p></figcaption>
+          </figure>
+          <figure class="work-card" role="listitem">
+            <img src="img/work-3d.jpg" alt="3D-принтер печатает деталь" width="640" height="420" loading="lazy">
+            <figcaption><h3>3D-печать</h3><p>Курс в Политехе, работа с принтером.</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts-layout">
+        <div class="contacts-info">
+          <p class="section-kicker">Контакты</p>
+          <h2 id="contacts-title">Связаться со мной</h2>
+          <p class="section-note">
+            Если хотите обсудить сотрудничество, задать вопрос о моих работах или предложить
+            проект — напишите мне.
+          </p>
+          <ul class="contact-list" role="list">
+            <li>
+              <span class="contact-label">Телефон</span>
+              <a class="contact-link" href="tel:+79117849554">+7 (911) 784-95-54</a>
+            </li>
+            <li>
+              <span class="contact-label">Email</span>
+              <a class="contact-link" href="mailto:loofleave@gmail.com">loofleave@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Город</span>
+              <span>Санкт-Петербург, ГУАП</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="field-name">Имя</label>
+            <input id="field-name" name="name" type="text" autocomplete="name"
+                   placeholder="Как к вам обращаться?" required>
+          </div>
+          <div class="field">
+            <label for="field-email">Email</label>
+            <input id="field-email" name="email" type="email" autocomplete="email"
+                   placeholder="you@example.ru" required>
+            <small class="field-error" id="emailError" hidden>Введите корректный email, содержащий символ «@».</small>
+          </div>
+          <div class="field">
+            <label for="field-message">Сообщение</label>
+            <textarea id="field-message" name="message" rows="5"
+                      placeholder="Ваше сообщение…" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">Полина Новикова</p>
+        <p class="footer-tagline">Прикладной искусственный интеллект и наука о данных.</p>
+      </div>
+      <ul class="socials" role="list" aria-label="Социальные сети">
+        <li>
+          <a class="social" href="https://vk.com/example" target="_blank" rel="noopener" aria-label="ВКонтакте">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.6 18.2c-5.9 0-9.4-4-9.5-10.7h3c.1 4.8 2.2 6.8 3.9 7.2V7.5h3v4.1c1.7-.2 3.4-2 4-4.1h3c-.7 3.4-3 5.2-4.6 6.1 1.6.8 4.2 2.8 5.1 6.6h-3.2c-.8-2.3-2.7-4.1-5.2-4.5v4.5h-.5Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="social" href="https://t.me/example" target="_blank" rel="noopener" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21.5 5 3.9 12c-1 .4-1 1-.2 1.2l4.4 1.4 1.7 5.2c.2.6.5.7.9.3l2.5-2.4 4.5 3.3c.8.5 1.4.2 1.6-.8l2.9-14c.3-1.2-.5-1.7-1.7-1.2ZM8 14l9.8-6.2c.4-.3.8-.1.5.2l-8 7.3-.3 3.1-2-4.4Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="social" href="https://github.com/example" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-4.8 0-1.1.4-2 1-2.7-.1-.2-.4-1.2.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.6.6.7 1 1.6 1 2.7 0 3.7-2.3 4.5-4.5 4.8.4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+          </a>
+        </li>
+      </ul>
+      <p class="footer-copy">© 2026 Полина Новикова</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сайт-визитка Полины Новиковой, студентки группы 4616 направления «Прикладная информатика», направленность «Прикладной искусственный интеллект и наука о данных». Интересы, навыки, достижения и планы.">
+  <title>Полина Новикова — прикладной искусственный интеллект</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Основная навигация">
+      <a href="#main" class="brand" aria-label="На главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" role="img" aria-hidden="true">
+            <path d="M12 2a2.5 2.5 0 0 1 2.5 2.5c0 .3-.05.6-.14.9l3 1.7a2.5 2.5 0 1 1-2.5 4.3L12 10l-2.86 1.4a2.5 2.5 0 1 1-2.5-4.3l3-1.7c-.09-.3-.14-.6-.14-.9A2.5 2.5 0 0 1 12 2Zm0 8.6-2.3 1.1a2.5 2.5 0 0 1 1.2 2.1v5.2a2 2 0 1 0 2.2 0v-5.2a2.5 2.5 0 0 1 1.2-2.1L12 10.6Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>Полина Новикова</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="menu">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="visually-hidden">Открыть меню</span>
+      </button>
+
+      <ul class="menu" id="menu" role="list">
+        <li><a class="menu-link" href="#main">Главная</a></li>
+        <li><a class="menu-link" href="#about">Обо мне</a></li>
+        <li><a class="menu-link" href="#program">Программа</a></li>
+        <li><a class="menu-link" href="#plans">Планы</a></li>
+        <li><a class="menu-link" href="#skills">Навыки</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Прикладная информатика · Прикладной ИИ и наука о данных</p>
+          <h1>Полина Новикова — <span class="accent">студентка ГУАП</span>, группа 4616</h1>
+          <p class="hero-lead">
+            Изучаю искусственный интеллект и науку о данных, чтобы создавать
+            более грамотные модели и агентов. Учусь программировать на Python,
+            работала с нейросетями, 3D-печатью и Unreal Engine 5.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#about">Обо мне</a>
+            <a class="btn btn-ghost" href="#contacts">Связаться</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="img/hero-ai.jpg" alt="Иллюстрация нейросети и анализа данных"
+               width="640" height="640" loading="eager">
+          <figcaption class="visually-hidden">Нейросеть и анализ данных</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <p class="section-kicker">Обо мне</p>
+        <h2 id="about-title">Кто я</h2>
+        <div class="about-layout">
+          <div class="about-text">
+            <p>
+              Меня зовут <strong>Новикова Полина Игоревна</strong>. Я учусь в группе
+              <strong>4616</strong> по направлению подготовки <strong>09.03.03 «Прикладная
+              информатика»</strong>, направленность <strong>«Прикладной искусственный интеллект
+              и наука о данных»</strong>.
+            </p>
+            <p>
+              Меня очень увлекает искусственный интеллект — хочу не просто пользоваться
+              готовыми моделями, но и понимать, как они работают. В будущем хочу заниматься
+              обучением моделей и агентов, чтобы их работа становилась точнее и полезнее.
+              Мои интересы поддерживает дядя — старший разработчик (сеньор), который
+              помогает с профессиональным развитием.
+            </p>
+            <p>
+              Уже владею Python, могу собрать простой сайт в блокноте, работала с нодами
+              в Unreal Engine 5 и проходила курс по 3D-печати в Политехе.
+            </p>
+          </div>
+          <ul class="skill-list" role="list">
+            <li>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2a2.5 2.5 0 0 1 2.5 2.5c0 .3-.05.6-.14.9l3 1.7a2.5 2.5 0 1 1-2.5 4.3L12 10l-2.86 1.4a2.5 2.5 0 1 1-2.5-4.3l3-1.7c-.09-.3-.14-.6-.14-.9A2.5 2.5 0 0 1 12 2Z" fill="currentColor"/></svg>
+              </span>
+              Студентка группы 4616
+            </li>
+            <li>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 5h16v14H4V5Zm2 2v4h12V7H6Zm0 6v2h8v-2H6Zm10 0v2h2v-2h-2Z" fill="currentColor"/></svg>
+              </span>
+              Направление 09.03.03 «Прикладная информатика»
+            </li>
+            <li>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 8h2v6H3V8Zm4 0h2v6H7V8Zm4 0h2v10h-2V8Zm4 0h2v10h-2V8Z" fill="currentColor"/></svg>
+              </span>
+              Направленность «Прикладной ИИ и наука о данных»
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="program" aria-labelledby="program-title">
+      <div class="container">
+        <p class="section-kicker">Образовательная программа</p>
+        <h2 id="program-title">Как я понимаю программу «Прикладной ИИ и наука о данных»</h2>
+        <div class="prose">
+          <p>
+            По моему мнению, эта программа соединяет фундаментальные знания информатики
+            с прикладным использованием искусственного интеллекта. Её цель — научить не просто
+            разрабатывать ПО, а применять методы машинного обучения и анализа данных к реальным
+            задачам: предсказывать, классифицировать, находить закономерности и принимать решения
+            на основе данных.
+          </p>
+          <p>
+            Мне кажется наиболее интересным, что программа охватывает сразу несколько перспективных
+            направлений: обучение моделей, работа с большими данными, создание агентов и их «обучение»
+            для более грамотной работы. Это как раз то, чем мне хотелось бы заниматься профессионально.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plans" aria-labelledby="plans-title">
+      <div class="container">
+        <p class="section-kicker">Почему я здесь и куда иду</p>
+        <h2 id="plans-title">Выбор программы и мои планы</h2>
+        <div class="plans-grid">
+          <div class="plan-card">
+            <h3>Почему выбрала эту программу</h3>
+            <p>
+              Выбирала программу по интересу к искусственному интеллекту и анализу данных.
+              Хочу не просто использовать готовые нейросети, а понимать их устройство и
+              совершенствовать их работу.
+            </p>
+          </div>
+          <div class="plan-card">
+            <h3>Профессиональные планы</h3>
+            <p>
+              После университета хочу работать с обучением моделей и агентов, решая реальные
+              задачи бизнеса и науки. В ближайшие годы — набрать опыт, попробовать подработку,
+              а в перспективе — стать специалистом по обучению и доводке ИИ-моделей.
+            </p>
+          </div>
+          <div class="plan-card">
+            <h3>Что меня поддерживает</h3>
+            <p>
+              Мой дядя — senior-разработчик, он помогает разбираться в технологиях и двигаться
+              в сторону профессионального роста в области ИИ.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="section-kicker">Интересы и навыки</p>
+        <h2 id="skills-title">Мои навыки, опыт и достижения</h2>
+        <div class="prose">
+          <p>
+            В сфере ИТ у меня пока небольшой, но разносторонний опыт. Я владею языком Python,
+            могу самостоятельно собрать простой сайт, работала с нодами в Unreal Engine 5 и
+            проходила курс по 3D-печати в Политехе. Интересы меня ведут от робототехники до
+            криптографии — в 9 классе выступала с исследовательской работой по криптографии
+            на нескольких конкурсах.
+          </p>
+        </div>
+        <div class="skills-block">
+          <h3>Технологии и направления</h3>
+          <ul class="chip-list" role="list">
+            <li>Python</li>
+            <li>Машинное обучение</li>
+            <li>Анализ данных</li>
+            <li>Unreal Engine 5 (ноды)</li>
+            <li>3D-печать</li>
+            <li>Робототехника</li>
+            <li>Криптография</li>
+            <li>Основы HTML/CSS</li>
+          </ul>
+        </div>
+        <div class="skills-block">
+          <h3>Достижения и мероприятия</h3>
+          <ul class="achieve-list" role="list">
+            <li>
+              <strong>Исследовательская работа по криптографии</strong> — выступление на нескольких
+              конкурсах (9 класс).
+            </li>
+            <li>
+              <strong>Курс по 3D-печати</strong> — Политех, практическая работа с 3D-принтером.
+            </li>
+            <li>
+              <strong>Занятия робототехникой</strong> — базовый опыт конструирования и программирования.
+            </li>
+            <li>
+              <strong>Unreal Engine 5</strong> — работа с нодами (визуальное программирование).
+            </li>
+          </ul>
+        </div>
+        <div class="gallery grid-works" role="list">
+          <figure class="work-card" role="listitem">
+            <img src="img/work-data.jpg" alt="Графики анализа данных и машинного обучения" width="640" height="420" loading="lazy">
+            <figcaption><h3>Анализ данных</h3><p>Визуализация данных и ML-моделей.</p></figcaption>
+          </figure>
+          <figure class="work-card" role="listitem">
+            <img src="img/work-robot.jpg" alt="Иллюстрация робототехники и машинного обучения" width="640" height="420" loading="lazy">
+            <figcaption><h3>Робототехника</h3><p>Интересы в области конструирования и ИИ.</p></figcaption>
+          </figure>
+          <figure class="work-card" role="listitem">
+            <img src="img/work-3d.jpg" alt="3D-принтер печатает деталь" width="640" height="420" loading="lazy">
+            <figcaption><h3>3D-печать</h3><p>Курс в Политехе, работа с принтером.</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts-layout">
+        <div class="contacts-info">
+          <p class="section-kicker">Контакты</p>
+          <h2 id="contacts-title">Связаться со мной</h2>
+          <p class="section-note">
+            Если хотите обсудить сотрудничество, задать вопрос о моих работах или предложить
+            проект — напишите мне.
+          </p>
+          <ul class="contact-list" role="list">
+            <li>
+              <span class="contact-label">Телефон</span>
+              <a class="contact-link" href="tel:+79117849554">+7 (911) 784-95-54</a>
+            </li>
+            <li>
+              <span class="contact-label">Email</span>
+              <a class="contact-link" href="mailto:loofleave@gmail.com">loofleave@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Город</span>
+              <span>Санкт-Петербург, ГУАП</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="field-name">Имя</label>
+            <input id="field-name" name="name" type="text" autocomplete="name"
+                   placeholder="Как к вам обращаться?" required>
+          </div>
+          <div class="field">
+            <label for="field-email">Email</label>
+            <input id="field-email" name="email" type="email" autocomplete="email"
+                   placeholder="you@example.ru" required>
+            <small class="field-error" id="emailError" hidden>Введите корректный email, содержащий символ «@».</small>
+          </div>
