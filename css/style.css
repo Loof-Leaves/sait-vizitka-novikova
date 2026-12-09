@@ -495,6 +495,9 @@ h3 { font-size: 1.15rem; font-weight: 700; }
   font-size: 0.85rem;
 }
 
+/* ---------- Sticky header offset ---------- */
+section[id] { scroll-margin-top: 84px; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 880px) {
   .hero-grid, .about-layout, .contacts-layout { grid-template-columns: 1fr; }
@@ -516,12 +519,14 @@ h3 { font-size: 1.15rem; font-weight: 700; }
     width: 100%;
     order: 3;
     flex-direction: column;
-    gap: 4px;
-    padding: 8px 0 14px;
+    gap: 2px;
+    padding: 10px 0 14px;
+    margin-top: 6px;
+    border-top: 1px solid var(--line);
   }
   .nav[data-open="true"] .menu { display: flex; }
 
-  .menu-link { padding: 12px 10px; }
+  .menu-link { padding: 14px 12px; }
 
   .gallery { grid-template-columns: 1fr; }
   .hero-actions { flex-direction: column; }
