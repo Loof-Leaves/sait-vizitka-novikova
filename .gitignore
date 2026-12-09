@@ -1,0 +1,7 @@
+# Служебные файлы локального превью и проверок
+.office-verify/
+actions.json
+httpd.log
+httpd.err
+preview.log
+preview.err
